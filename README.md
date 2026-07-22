@@ -1,17 +1,17 @@
+# Software Engineering Student @ TU Wien
 
+Focused on high-performance Java systems, cloud-native architecture, and observability.
 
-I am a Computer Science student at **TU Wien**, focused on building efficient, unique, and professional software solutions. My approach is defined by "Less is More", prioritizing deep architectural understanding and performance over quantity.
+---
 
-### Technical Focus
-* **Core:** Java (Performance-near), Python (AI/ML)
-* **Interests:** Observability, Algorithm Optimization, Rechnerarchitektur
-* **Systems:** Docker, Unix, CI/CD (GitHub Actions)
+## Featured Project
 
-### Academic Context (TU Wien)
-Currently in my 2nd semester, specializing in the intersection of **High-Performance Systems** and **Artificial Intelligence**. I apply academic theorems (Mathematical Analysis, Algorithms & Data Structures, Computer Systems & Structures, Advanced Programming Concepts) directly to production-grade code.
+### [CrypticCore Engine](https://github.com/masoud-kaderpur/CrypticCore-Engine)
+A high-throughput, low-memory Java 21 streaming encryption engine with native OpenTelemetry (OTLP) instrumentation.
 
-### Featured Project: [CrypticCore Engine](https://github.com/masoud-kaderpur/CrypticCore-Engine)
-A high-throughput Java encryption engine optimized for $O(1)$ memory consumption and hardware-level cache efficiency.
+---
 
+## Contact
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=masoud-kaderpur&layout=compact&theme=transparent&text_color=ffffff&bg_color=00000000&hide_border=true&langs_count=6" width="500" />
+* **Email:** [contact@kaderpur.com](mailto:contact@kaderpur.com)
+* **LinkedIn:** [linkedin.com/in/masoud-kaderpur](https://www.linkedin.com/in/masoud-kaderpur)
